@@ -1,0 +1,1 @@
+AG-Grid Clone is an open-source data-grid component built for high-performance rendering of large tabular datasets. It supports features such as sorting, filtering, pagination, and column resizing out of the box. The project aims to provide a lightweight, framework-agnostic alternative to commercial grid solutions.
